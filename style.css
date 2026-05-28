@@ -1,0 +1,8 @@
+body { background: #94a63d; margin: 0; font-family: sans-serif; }
+.secure-terminal { padding: 44px; display: flex; }
+.block-cluster-0 { color: #605ddc; font-size: 15px; margin-bottom: 5px; }
+.block-router-1 { color: #7d758a; font-size: 18px; margin-bottom: 5px; }
+.block-logger-2 { color: #713e86; font-size: 16px; margin-bottom: 5px; }
+.block-session-3 { color: #5a45fa; font-size: 21px; margin-bottom: 5px; }
+.block-cache-4 { color: #41609a; font-size: 12px; margin-bottom: 5px; }
+.block-cluster-5 { color: #78f665; font-size: 20px; margin-bottom: 5px; }
